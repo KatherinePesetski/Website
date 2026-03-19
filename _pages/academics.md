@@ -7,7 +7,7 @@ permalink: /academics/
 ## Degree
 **B.S. Electrical Engineering**, Purdue University  
 *Expected Graduation: Spring 2027*  
-GPA:  3.76  
+GPA:  3.62  
 John Martinson Honors College
 
 ## Engineering Inspiration
@@ -16,10 +16,10 @@ Growing up, my parents instilled in me a love for physics and math. Annual trips
 In high school, I expanded this passion through robotics, programming competitions, math contests, and IT internships. But it was a deeply personal experience, watching my grandfather battle dementia, that gave my interests purpose. I want to use robotics and electronics to create more reliable, accessible medical devices, particularly in early Alzheimer’s detection. For me, engineering is not only about solving problems, but also about helping others.
 
 ## Coursework
-- **Computer Science:** C Programming Applications, Python for Data Science  
+- **Computer Science:** C Programming Applications, Python for Data Science   
 - **Physics:** Electricity and Magnetism  
 - **Mathematics:** Calculus I–III, Linear Algebra, Differential Equations  
-- **Electrical Engineering:** Fundamentals of ECE, ECE Lab I  
+- **Electrical Engineering:** Fundamentals of ECE 1 & 2, ECE Lab 1 & 2, Advanced C Programming, Digital Design System Design   
 
 ## Awards
 - Northrop Grumman Scholarship
